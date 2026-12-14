@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shiva Malek — Web Designer · WordPress, Elementor & Astro</title>
+<meta name="description" content="Remote web designer and developer. Fast, animated WordPress, Elementor and Astro websites with SEO built in. 6+ years, 50+ sites.">
+<meta name="theme-color" content="#0a0a0a"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--panel:#141414;--edge:#2c2f20;--lime:#d4f149;--txt:#f4f4f0;--dim:#cfd8cf;--ink:#0a0a0a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font:17px/1.65 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:hidden;}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:inherit}
+h1,h2,h3,.disp{font-family:Space Grotesk,"Helvetica Neue",Arial,sans-serif}
+nav{display:flex;justify-content:space-between;align-items:center;padding:28px 0}
+.logo{font:800 20px Space Grotesk,Arial,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo b{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--lime);color:var(--ink);font-size:16px}
+.links{display:flex;gap:28px;font-size:15px}.links a{text-decoration:none;color:var(--dim)}.links a:hover{color:var(--txt)}
+.pill{font-size:14px;font-weight:600;border:1px solid var(--edge);background:var(--panel);border-radius:99px;padding:9px 18px;display:inline-flex;gap:9px;align-items:center}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--lime)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;padding:56px 0 110px}
+h1,h2{font-weight:600;letter-spacing:-.02em}
+h1{font-size:clamp(36px,5.4vw,64px);line-height:1.06;margin-bottom:24px}
+h2{font-size:clamp(30px,4.2vw,48px);line-height:1.12;margin-bottom:14px}
+.g{color:#fff}.l{color:var(--lime)}
+.lead{font-size:18px;color:var(--dim);max-width:520px}
+.cta{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;gap:10px;align-items:center;padding:14px 28px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--edge);transition:transform .2s}
+.btn.p{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.btn:hover{transform:translateY(-3px)}
+.art{position:relative;padding-bottom:36px}
+.art svg{width:100%;height:auto;display:block;overflow:visible}
+.line{stroke-dasharray:900;stroke-dashoffset:900;animation:dr 2.4s .3s ease forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+.node{opacity:0;transform-box:fill-box;transform-origin:center;animation:pp .6s cubic-bezier(.2,1.5,.4,1) forwards}
+@keyframes pp{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1)}}
+.float{animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-8px)}}
+.glass{position:absolute;background:linear-gradient(145deg,#161616,#0e0e0e);border:1px solid var(--edge);border-radius:14px;padding:14px 18px;font-size:13px;color:var(--dim);line-height:1.4}
+.glass b{display:block;font:700 15px Space Grotesk,Arial,sans-serif;color:var(--lime);margin-bottom:2px}
+.me{position:absolute;right:0;bottom:-6%;width:56%;aspect-ratio:4/5;border-radius:22px;border:2px solid var(--lime);background:var(--panel);color:var(--lime);display:grid;place-items:center;font:800 54px Space Grotesk,Arial,sans-serif;overflow:hidden;transform:rotate(2.5deg);box-shadow:-14px 14px 0 #d4f14922}
+.me img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ab{position:relative;aspect-ratio:4/5;max-width:380px;border-radius:22px;border:1px solid var(--edge);background:linear-gradient(145deg,#161616,#0e0e0e);display:grid;place-items:center;font:800 72px Space Grotesk,Arial,sans-serif;color:var(--lime);overflow:hidden}.ab img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.al{color:#c3cbc5;margin:0 0 16px;max-width:560px}
+.sg{margin-bottom:26px}.sg h3{font-size:15px;color:var(--lime);margin-bottom:6px;letter-spacing:.04em}.sk .skills{margin-top:8px}.skills span{transition:border-color .2s}.skills span:hover{border-color:var(--lime)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.sc{background:linear-gradient(145deg,#141414,#0e0e0e);border:1px solid var(--edge);border-radius:18px;padding:28px}
+.sc .n{font:700 18px Space Grotesk,Arial,sans-serif;color:var(--lime)}.sc h3{font-size:21px;margin:4px 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{border:1px solid var(--edge);background:#0a0a0a;border-radius:99px;padding:6px 14px;font-size:14px}
+.sc.hl{background:var(--lime);color:var(--ink);border-color:var(--lime)}.sc.hl .n{color:var(--ink)}.sc.hl .chips span{background:#0a0a0a;color:var(--lime);border-color:#0a0a0a}
+.wgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.w{border-top:2px solid var(--lime);padding:16px 4px 0}.w b{display:block;font:700 18px Space Grotesk,Arial,sans-serif;margin-bottom:8px}.w span{color:var(--dim);font-size:15px}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:8px}a,.btn,.dk{cursor:pointer}.btn,.dk{min-height:44px}.links a{padding:8px 2px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--lime);color:var(--ink);padding:10px 16px;border-radius:8px;z-index:9}.skip:focus{left:8px}
+.proj{display:grid;grid-template-columns:260px 1fr;gap:34px;align-items:center;background:linear-gradient(145deg,#141414,#0e0e0e);border:1px solid var(--edge);border-radius:22px;padding:22px}.proj img{width:100%;border-radius:16px;border:1px solid var(--edge);display:block}.proj .n{font:700 18px Space Grotesk,Arial,sans-serif;color:var(--lime)}.proj h3{font-size:26px;margin:4px 0 8px}.proj p{color:var(--dim);margin-bottom:14px;max-width:520px}@media(max-width:700px){.proj{grid-template-columns:1fr}}
+section{padding:84px 0 0}
+.head{display:flex;justify-content:space-between;gap:40px;align-items:flex-end;margin-bottom:44px;flex-wrap:wrap}
+.head h2:before{content:'';display:block;width:36px;height:2px;background:var(--lime);margin-bottom:16px}.head p{max-width:340px;color:var(--dim);font-size:14.5px}
+.row3{display:grid;grid-template-columns:repeat(3,1fr);align-items:stretch}
+.c{background:linear-gradient(145deg,#141414,#0e0e0e);border:1px solid var(--edge);padding:34px 30px;display:flex;flex-direction:column;gap:12px}
+.c:first-child{border-radius:18px 0 0 18px}.c:last-child{border-radius:0 18px 18px 0}
+.c .n{font:700 20px Space Grotesk,Arial,sans-serif;color:var(--lime)}
+.c h3{font-size:20px;line-height:1.25}
+.c p{color:var(--dim);font-size:15px}
+.c.hl{background:var(--lime);color:var(--ink);border-color:var(--lime);margin:-26px 0;padding:40px 30px;border-radius:6px;z-index:1}
+.c.hl .n{color:var(--ink)}.c.hl p{color:#33400a}
+.ic{width:62px;height:62px;border-radius:50%;border:2px solid var(--lime);display:grid;place-items:center;margin-bottom:6px}
+.ic svg{width:28px;height:28px}
+.hl .ic{border-color:var(--ink)}
+.dk{display:inline-block;background:var(--ink);color:var(--lime);padding:11px 20px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none;margin-top:12px;align-self:flex-start}
+.two{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
+.job{border-left:2px solid var(--lime);padding:2px 0 2px 24px;margin-bottom:34px}
+.job h3{font-size:22px}.job .m{color:var(--dim);font-size:14.5px;margin:3px 0 10px}
+.job ul{padding-left:18px;color:#c3cbc5;font-size:15.5px}.job li{margin:5px 0}
+.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+.stat div{background:var(--panel);border:1px solid var(--edge);border-radius:14px;padding:16px}
+.stat b{display:block;font:800 30px Space Grotesk,Arial,sans-serif;color:var(--lime)}.stat span{font-size:13px;color:var(--dim)}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.skills span{border:1px solid var(--edge);background:var(--panel);border-radius:99px;padding:7px 16px;font-size:14px}
+.contact{margin:110px 0 40px;background:var(--lime);color:var(--ink);border-radius:26px;padding:62px 34px;text-align:center}
+.contact h2{max-width:660px;margin:0 auto 24px}
+.contact .dk{margin:0;font-size:16px;padding:15px 28px}
+footer{text-align:center;color:var(--dim);font-size:14px;padding:12px 0 44px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.rv.on{opacity:1;transform:none}
+@media(max-width:860px){.hero,.two{grid-template-columns:1fr}.links{display:none}.row3{grid-template-columns:1fr;gap:14px}.c,.c:first-child,.c:last-child{border-radius:18px}.c.hl{margin:0;padding:34px 30px;border-radius:18px}.me{width:26%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.node{opacity:1!important;transform:none!important}.line{stroke-dashoffset:0!important}}
+</style></head>
+<body><a class="skip" href="#skills">Skip to content</a><div class="wrap">
+
+<nav>
+<a class="logo" href="#"><b>S</b>Shiva Malek</a>
+<div class="links"><a href="#skills">Skills</a><a href="#why">Why me</a><a href="#about">About</a><a href="#exp">Experience</a><a href="#hire">Contact</a></div>
+<span class="pill"><i></i>Open to remote work</span>
+</nav>
+
+<div class="hero">
+<div>
+<h1>Hi, I'm <span class="l">Shiva.</span> <span class="g">I build websites that</span> move, load fast and get <span class="l">found.</span></h1>
+<p class="lead">I'm a web designer and developer with 6+ years of experience, working remotely in WordPress, Elementor and Astro. I also do the SEO and Google Ads, so the sites I build get found.</p>
+<div class="cta"><a class="btn p" href="mailto:shivamalekpoor215@gmail.com">Hire me &rarr;</a><a class="btn" href="#do">See what I do</a></div>
+</div>
+
+<div class="art">
+<svg viewBox="0 0 520 380" role="img" aria-label="Animated rising line chart with WordPress, Elementor and Astro markers">
+<g stroke="#ffffff10"><path d="M0 95h520M0 190h520M0 285h520"/></g>
+<path class="line" d="M0 300 C 60 300, 80 230, 140 240 S 220 310, 270 230 S 360 120, 410 130 S 480 60, 520 40" fill="none" stroke="#d4f149" stroke-width="3" stroke-linecap="round"/>
+<g class="node" style="animation-delay:.9s"><circle cx="140" cy="240" r="22" fill="#121212" stroke="#d4f149" stroke-width="2"/><text x="140" y="247" text-anchor="middle" font-family="Space Grotesk,Arial" font-weight="800" font-size="20" fill="#d4f149">W</text></g>
+<g class="node" style="animation-delay:1.5s"><circle cx="270" cy="230" r="22" fill="#121212" stroke="#d4f149" stroke-width="2"/><text x="270" y="237" text-anchor="middle" font-family="Space Grotesk,Arial" font-weight="800" font-size="20" fill="#d4f149">E</text></g>
+<g class="node" style="animation-delay:2.1s"><circle cx="410" cy="130" r="22" fill="#d4f149"/><text x="410" y="137" text-anchor="middle" font-family="Space Grotesk,Arial" font-weight="800" font-size="20" fill="#0a0a0a">A</text></g>
+</svg>
+<div class="glass float" style="left:0;top:2%"><b>Local rank</b>Up on Google Maps</div>
+<div class="glass float" style="left:0;bottom:-10%;animation-delay:1.2s"><b>Page speed</b>Built to be fast</div>
+<div class="me" role="img" aria-label="Photo of Shiva">SM<img src="me.jpg" alt="Shiva Malek" onerror="this.remove()"></div>
+</div>
+</div>
+
+<section id="skills"><div class="head rv"><h2><span class="l">Everything</span> <span class="g">I bring to your team.</span></h2><p>Real tools from real client work. Design, build and rank, all in one person.</p></div><div class="sgrid"><div class="sc rv hl"><div class="n">01.</div><h3>Web development</h3><div class="chips"><span>WordPress</span><span>Elementor + addons</span><span>Astro</span><span>Custom themes</span><span>Custom templates</span><span>Custom post types</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Page speed</span><span>Website security</span><span>Mobile-responsive</span></div></div><div class="sc rv"><div class="n">02.</div><h3>Design</h3><div class="chips"><span>UX / UI</span><span>Figma</span><span>Sketch</span><span>Photoshop</span><span>Illustrator</span><span>InDesign</span><span>Canva</span></div></div><div class="sc rv"><div class="n">03.</div><h3>SEO</h3><div class="chips"><span>Technical SEO</span><span>On-page SEO</span><span>Local SEO</span><span>Google Business Profile</span><span>Maps rank tracking</span><span>Schema</span><span>Internal linking</span><span>Content refreshes</span><span>Link prospecting</span><span>SERP &amp; AI-search monitoring</span><span>SEMrush</span><span>Search Console</span><span>Google Analytics</span></div></div><div class="sc rv"><div class="n">04.</div><h3>Google Ads &amp; reporting</h3><div class="chips"><span>Google Ads campaigns</span><span>Lead attribution reports</span><span>Monthly client reports</span></div></div><div class="sc rv"><div class="n">05.</div><h3>How I work</h3><div class="chips"><span>100% remote</span><span>Written, async updates</span><span>Asana</span><span>English</span><span>Fast turnaround</span></div></div></div></section>
+
+<section id="why"><div class="head rv"><h2><span class="g">Why</span> <span class="l">hire me.</span></h2><p>What you get on day one.</p></div>
+<div class="wgrid">
+<div class="w rv"><b>One person, whole job</b><span>I design the site, build it and make sure it ranks, so you don't need three hires.</span></div>
+<div class="w rv"><b>Fast by default</b><span>Static-first Astro and tuned WordPress builds, checked for speed and mobile before launch.</span></div>
+<div class="w rv"><b>Works with real clients</b><span>I run SEO and Google Ads for local service businesses every week, so I know what brings leads.</span></div>
+<div class="w rv"><b>Easy to work with</b><span>Remote, written updates, clear steps, and nothing goes live without your approval.</span></div>
+<div class="w rv"><b>Ready now</b><span>Available to start remotely right away.</span></div>
+</div></section>
+
+<section id="about"><div class="two rv">
+<div><div class="ab"><span>SM</span><img src="me.jpg" alt="Shiva Malek" onerror="this.remove()"></div></div>
+<div><h2><span class="g">About</span> <span class="l">me</span></h2>
+<p class="al">I'm Shiva Malek, a web designer and developer. For 6+ years I've been turning ideas into fast, good-looking websites, more than 50 so far, using WordPress, Elementor and Astro.</p>
+<p class="al">Today I work with a digital marketing agency in Los Angeles, running SEO and Google Ads for local service businesses. That means I don't just build a site and hand it over. I know what it takes for the site to show up on Google and bring in calls.</p>
+<p class="al">I work remotely, in English, and keep clients updated in writing so there are no surprises. I'm looking for remote roles in web design, WordPress, Elementor and Astro development.</p></div>
+</div></section>
+
+<section id="do"><div class="head rv"><h2><span class="l">Design that looks sharp.</span><br><span class="g">Code that runs lean.</span></h2><p>Three things I do every day, for businesses that want to be found and want to look good doing it.</p></div>
+<div class="row3">
+<div class="c rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#d4f149" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18"/></svg></div><h3>WordPress &amp; Elementor</h3><p>Custom themes, templates and post types. Clean Elementor builds your team can edit without breaking anything.</p></div>
+<div class="c hl rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg></div><h3>Astro, speed &amp; security</h3><p>Static-first pages that ship almost no JavaScript. Core Web Vitals, clean images and scripts, hardened setups.</p><a class="dk" href="mailto:shivamalekpoor215@gmail.com">Let's talk &rarr;</a></div>
+<div class="c rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#d4f149" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5M8 11l2 2 4-4"/></svg></div><h3>SEO &amp; Google Ads</h3><p>Technical and local SEO, Business Profile and Maps ranking, and Google Ads for local service businesses.</p></div>
+</div></section>
+
+<section id="how"><div class="head rv"><h2><span class="g">Clear steps,</span> <span class="l">no surprises.</span></h2><p>Written updates at every stage, and nothing goes live without your approval.</p></div>
+<div class="row3">
+<div class="c rv"><div class="n">01.</div><h3>Understand</h3><p>Goals, customers and competitors first, then a simple plan for pages and search.</p></div>
+<div class="c hl rv"><div class="n">02.</div><h3>Design &amp; build</h3><p>Figma to a responsive build, with motion where it helps and speed budgets from day one.</p></div>
+<div class="c rv"><div class="n">03.</div><h3>Launch &amp; grow</h3><p>Tracking, indexing and local listings, then monthly improvements you can measure.</p></div>
+</div></section>
+
+<section id="exp"><div class="two">
+<div class="rv"><h2><span class="g">6+ years</span><br>designing, building <span class="l">and ranking.</span></h2>
+<div class="stat"><div><b>6+</b><span>years</span></div><div><b>50+</b><span>sites built</span></div><div><b>3</b><span>core stacks</span></div></div>
+<div class="skills"><span>WordPress</span><span>Elementor</span><span>Astro</span><span>HTML · CSS · JS</span><span>Figma</span><span>Technical SEO</span><span>Local SEO</span><span>Google Ads</span></div></div>
+<div class="rv">
+<div class="job"><h3>SEO, Google Ads &amp; Web Specialist</h3><div class="m">Digital marketing agency · Los Angeles · Current</div>
+<ul><li>Run recurring SEO for local-service clients: content, internal linking, schema, technical reports.</li><li>Track Business Profile, Maps rankings and AI-search results every week.</li><li>Plan and manage Google Ads and report on lead attribution.</li><li>Build and edit sites in WordPress/Elementor and Astro.</li></ul></div>
+<div class="job"><h3>Freelance Web Designer &amp; Developer</h3><div class="m">Independent · 6+ years · 50+ websites</div>
+<ul><li>Responsive sites built with Elementor, custom themes and Astro.</li><li>Designed in Figma, Photoshop, Illustrator and Canva, then built and speed-tuned.</li></ul></div>
+</div></div></section>
+
+<div class="contact rv" id="hire"><h2>Hire me. I'm ready to start <span style="opacity:.6">remote, right away.</span></h2><a class="dk" href="mailto:shivamalekpoor215@gmail.com">shivamalekpoor215@gmail.com</a></div>
+<footer>© 2026 Shiva Malek · Bachelor of Technology · English</footer>
+</div>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
+</script>
+</body></html>
